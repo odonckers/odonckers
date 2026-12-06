@@ -11,22 +11,37 @@ Product engineer and architect. I build agents for the busywork and software peo
 - 2026-12-05 · [Breaking the API before anyone depends on it](https://odonckers.dev/journal/2026-12-05-domestic-ui/) (domestic-ui)
 - 2026-12-05 · [Handing my infrastructure to agents, one plan at a time](https://odonckers.dev/journal/2026-12-05-infra/) (Infrastructure)
 - 2026-12-05 · [A sky that follows your sunset, and a journal that writes itself up](https://odonckers.dev/journal/2026-12-05-odonckers-dev/) (odonckers.dev)
+- 2026-12-05 · [Redline starts over, in the terminal](https://odonckers.dev/journal/2026-12-05-redline/) (Redline)
 - 2026-12-04 · [A UI audit: fifteen bugs fixed, six design changes in](https://odonckers.dev/journal/2026-12-04-domestic-ui/) (domestic-ui)
-- 2026-12-04 · [A portfolio you drive like Neovim](https://odonckers.dev/journal/2026-12-04-odonckers-dev/) (odonckers.dev)
 
 [Read the journal](https://odonckers.dev/journal/)
 
-## What’s on my bench
+## What I build, and what it stands on
+
+**Foundation** · The ground every other project stands on. OwenOS holds the shared context: what each agent did, the words I approved it with, and what came of it. Infrastructure turns my DNS, repos and sites into code that agents change by pull request. Nothing leaves either one without my yes.
+
+- **[OwenOS](https://odonckers.dev/projects/owenos/)** · Running. The operating system I run my own agents on. One shared context every agent reads and writes, so any of them can pick up where another left off.
+- **[Infrastructure](https://odonckers.dev/projects/infra/)** · Running. All of my personal infrastructure as Terraform, so agents can change it through pull requests and I can audit every change.
+
+**The site** · Where the work shows. Each evening a routine reads the day's commits and OwenOS tasks, drafts a write-up per project, and opens a pull request here. I read it and merge, and the site and my GitHub profile rebuild on their own.
+
+- **[odonckers.dev](https://odonckers.dev/projects/odonckers-dev/)** · Running. This site. A portfolio you drive like Neovim, whose colour follows the sun where you are, and whose every word is a Markdown file an agent can write. [Source](https://github.com/odonckers/dev)
+
+**Projects** · What I build on top: apps, a design system and agent tools. Their work flows down into OwenOS and comes back up here as the journal.
 
 - **[Worldpane](https://odonckers.dev/projects/worldpane/)** · In progress. A desktop canvas for designing agent factories, watching CLI agents work through them, and approving each outward action from one gate.
 - **[Remembrancer](https://odonckers.dev/projects/remembrancer/)** · In progress. An open source memory platform for AI agents. Any agent can pick up where another left off, and it recalls only what every person who will see its answer may already see. [Source](https://github.com/odonckers/remembrancer)
-- **[OwenOS](https://odonckers.dev/projects/owenos/)** · Running. The operating system I run my own agents on. One shared context every agent reads and writes, so any of them can pick up where another left off.
 - **[domestic-ui](https://odonckers.dev/projects/domestic-ui/)** · Pre-release. A standards-first design system. Write semantic HTML, link one stylesheet, and the page is finished in light and dark. [Source](https://github.com/odonckers/domestic-ui)
-- **[Redline](https://odonckers.dev/projects/redline/)** · Pre-release. A fast, keyboard-first desktop client for Redmine, in the style of Linear. Works with any Redmine server and your own API key. [Source](https://github.com/odonckers/redline)
+- **[Redline](https://odonckers.dev/projects/redline/)** · Pre-release. Your issue trackers in the terminal, at the speed of Vim. Redmine first, more trackers to come. [Source](https://github.com/odonckers/redline)
 - **[Berean](https://odonckers.dev/projects/berean/)** · In progress. An open source Bible study app with Markdown notes and a study canvas, on one shared Rust core. [Source](https://github.com/odonckers/berean)
+
+**Spikes** · Short bets that prove an idea or end it.
+
 - **[Tessera](https://odonckers.dev/projects/tessera/)** · Concept. A concept for an operating system built around shared information instead of separate apps, where AI composes the interface for each question.
-- **[Infrastructure](https://odonckers.dev/projects/infra/)** · Running. All of my personal infrastructure as Terraform, so agents can change it through pull requests and I can audit every change.
-- **[odonckers.dev](https://odonckers.dev/projects/odonckers-dev/)** · Running. This site. A portfolio you drive like Neovim, whose colour follows the sun where you are, and whose every word is a Markdown file an agent can write. [Source](https://github.com/odonckers/dev)
+
+## What I work with
+
+[Astro](https://odonckers.dev/stack/astro/) · [Claude Code](https://odonckers.dev/stack/claude-code/) · [Cloudflare](https://odonckers.dev/stack/cloudflare/) · [CSS](https://odonckers.dev/stack/css/) · [Docker](https://odonckers.dev/stack/docker/) · [Expo](https://odonckers.dev/stack/expo/) · [GitHub](https://odonckers.dev/stack/github/) · [GitHub Actions](https://odonckers.dev/stack/github-actions/) · [GPUI](https://odonckers.dev/stack/gpui/) · [HTML](https://odonckers.dev/stack/html/) · [iOS and macOS](https://odonckers.dev/stack/apple-platforms/) · [Markdown](https://odonckers.dev/stack/markdown/) · [MCP](https://odonckers.dev/stack/mcp/) · [Notion](https://odonckers.dev/stack/notion/) · [Postgres](https://odonckers.dev/stack/postgres/) · [Rust](https://odonckers.dev/stack/rust/) · [Terraform](https://odonckers.dev/stack/terraform/) · [TypeScript](https://odonckers.dev/stack/typescript/) · [UniFFI](https://odonckers.dev/stack/uniffi/) · [Web components](https://odonckers.dev/stack/web-components/) · [WebAssembly](https://odonckers.dev/stack/webassembly/)
 
 ## What I hold to
 
