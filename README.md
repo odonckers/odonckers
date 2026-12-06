@@ -25,7 +25,7 @@ Product engineer and architect. I build agents for the busywork and software peo
 
 **The site** · Where the work shows. Each evening a routine reads the day's commits and OwenOS tasks, drafts a write-up per project, and opens a pull request here. I read it and merge, and the site and my GitHub profile rebuild on their own.
 
-- **[odonckers.dev](https://odonckers.dev/projects/odonckers-dev/)** · Running. This site. A portfolio you drive like Neovim, whose colour follows the sun where you are, and whose every word is a Markdown file an agent can write. [Source](https://github.com/odonckers/dev)
+- **[odonckers.dev](https://odonckers.dev/projects/odonckers-dev/)** · Running. This site. A calm, bright portfolio you drive like Neovim, and whose every word is a Markdown file an agent can write. [Source](https://github.com/odonckers/dev)
 
 **Projects** · What I build on top: apps, a design system and agent tools. Their work flows down into OwenOS and comes back up here as the journal.
 
