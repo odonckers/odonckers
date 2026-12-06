@@ -1,0 +1,43 @@
+name: sync
+
+# This README is a snippet of odonckers.dev. It is built from the site's Markdown in odonckers/dev
+# by scripts/profile.mjs, so change the words there. This job rebuilds it and commits only when it changed.
+on:
+  schedule:
+    - cron: "41 */3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/sync.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync
+  cancel-in-progress: false
+
+jobs:
+  readme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/checkout@v5
+        with:
+          repository: odonckers/dev
+          path: site
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+      - run: npm ci --prefix site --ignore-scripts
+      - run: node site/scripts/profile.mjs > README.md
+      - name: Commit if changed
+        run: |
+          git diff --quiet README.md && { echo "README is current"; exit 0; }
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "docs: sync profile from odonckers.dev@$(git -C site rev-parse --short HEAD)"
+          git push
