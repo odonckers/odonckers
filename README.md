@@ -8,11 +8,11 @@ Product engineer and architect. I build agents for the busywork and software peo
 
 ## What I’m working on
 
+- 2026-12-06 · [One gate in front of every release](https://odonckers.dev/journal/2026-12-06-infra/) (Infrastructure)
+- 2026-12-06 · [A calmer site with a terminal underneath](https://odonckers.dev/journal/2026-12-06-odonckers-dev/) (odonckers.dev)
+- 2026-12-06 · [OwenOS checks its own work](https://odonckers.dev/journal/2026-12-06-owenos/) (OwenOS)
+- 2026-12-06 · [Redline 0.2.0 ships, and releases itself from now on](https://odonckers.dev/journal/2026-12-06-redline/) (Redline)
 - 2026-12-05 · [Breaking the API before anyone depends on it](https://odonckers.dev/journal/2026-12-05-domestic-ui/) (domestic-ui)
-- 2026-12-05 · [Handing my infrastructure to agents, one plan at a time](https://odonckers.dev/journal/2026-12-05-infra/) (Infrastructure)
-- 2026-12-05 · [A sky that follows your sunset, and a journal that writes itself up](https://odonckers.dev/journal/2026-12-05-odonckers-dev/) (odonckers.dev)
-- 2026-12-05 · [Redline starts over, in the terminal](https://odonckers.dev/journal/2026-12-05-redline/) (Redline)
-- 2026-12-04 · [A UI audit: fifteen bugs fixed, six design changes in](https://odonckers.dev/journal/2026-12-04-domestic-ui/) (domestic-ui)
 
 [Read the journal](https://odonckers.dev/journal/)
 
@@ -41,7 +41,7 @@ Product engineer and architect. I build agents for the busywork and software peo
 
 ## What I work with
 
-[Astro](https://odonckers.dev/stack/astro/) · [Claude Code](https://odonckers.dev/stack/claude-code/) · [Cloudflare](https://odonckers.dev/stack/cloudflare/) · [CSS](https://odonckers.dev/stack/css/) · [Docker](https://odonckers.dev/stack/docker/) · [Expo](https://odonckers.dev/stack/expo/) · [GitHub](https://odonckers.dev/stack/github/) · [GitHub Actions](https://odonckers.dev/stack/github-actions/) · [GPUI](https://odonckers.dev/stack/gpui/) · [HTML](https://odonckers.dev/stack/html/) · [iOS and macOS](https://odonckers.dev/stack/apple-platforms/) · [Markdown](https://odonckers.dev/stack/markdown/) · [MCP](https://odonckers.dev/stack/mcp/) · [Notion](https://odonckers.dev/stack/notion/) · [Postgres](https://odonckers.dev/stack/postgres/) · [Rust](https://odonckers.dev/stack/rust/) · [Terraform](https://odonckers.dev/stack/terraform/) · [TypeScript](https://odonckers.dev/stack/typescript/) · [UniFFI](https://odonckers.dev/stack/uniffi/) · [Web components](https://odonckers.dev/stack/web-components/) · [WebAssembly](https://odonckers.dev/stack/webassembly/)
+[Astro](https://odonckers.dev/stack/astro/) · [Claude Code](https://odonckers.dev/stack/claude-code/) · [Cloudflare](https://odonckers.dev/stack/cloudflare/) · [CSS](https://odonckers.dev/stack/css/) · [Docker](https://odonckers.dev/stack/docker/) · [Expo](https://odonckers.dev/stack/expo/) · [GitHub](https://odonckers.dev/stack/github/) · [GitHub Actions](https://odonckers.dev/stack/github-actions/) · [GPUI](https://odonckers.dev/stack/gpui/) · [Homebrew](https://odonckers.dev/stack/homebrew/) · [HTML](https://odonckers.dev/stack/html/) · [iOS and macOS](https://odonckers.dev/stack/apple-platforms/) · [Markdown](https://odonckers.dev/stack/markdown/) · [MCP](https://odonckers.dev/stack/mcp/) · [Notion](https://odonckers.dev/stack/notion/) · [npm](https://odonckers.dev/stack/npm/) · [Postgres](https://odonckers.dev/stack/postgres/) · [Rust](https://odonckers.dev/stack/rust/) · [Terraform](https://odonckers.dev/stack/terraform/) · [TypeScript](https://odonckers.dev/stack/typescript/) · [UniFFI](https://odonckers.dev/stack/uniffi/) · [Web components](https://odonckers.dev/stack/web-components/) · [WebAssembly](https://odonckers.dev/stack/webassembly/)
 
 ## What I hold to
 
