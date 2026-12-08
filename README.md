@@ -30,6 +30,7 @@ Product engineer and architect. I build agents for the busywork and software peo
 - **[Worldpane](https://odonckers.dev/projects/worldpane/)** · In progress. A desktop canvas for designing agent factories, watching CLI agents work through them, and approving each outward action from one gate.
 - **[Remembrancer](https://odonckers.dev/projects/remembrancer/)** · In progress. An open source memory platform for AI agents. Any agent can pick up where another left off, and it recalls only what every person who will see its answer may already see. [Source](https://github.com/odonckers/remembrancer)
 - **[domestic-ui](https://odonckers.dev/projects/domestic-ui/)** · Pre-release. A standards-first design system. Write semantic HTML, link one stylesheet, and the page is finished in light and dark. [Source](https://github.com/odonckers/domestic-ui)
+- **[Calmshell](https://odonckers.dev/projects/calmshell/)** · Pre-release. A design system for sites that read like a calm product page and drive like an editor. One stylesheet, one script, no build. [Source](https://github.com/odonckers/calmshell)
 - **[Redline](https://odonckers.dev/projects/redline/)** · Pre-release. Your issue trackers in the terminal, at the speed of Vim. Redmine first, more trackers to come. [Source](https://github.com/odonckers/redline)
 - **[Berean](https://odonckers.dev/projects/berean/)** · In progress. An open source Bible study app with Markdown notes and a study canvas, on one shared Rust core. [Source](https://github.com/odonckers/berean)
 
