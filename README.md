@@ -2,8 +2,6 @@
 
 # Hi, I'm Owen
 
-**Hand the busywork to agents. Go talk.**
-
 Product engineer and architect. I build agents for the busywork and software people enjoy, so we log off sooner and talk to each other more.
 
 ## What I’m working on
