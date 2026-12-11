@@ -6,11 +6,11 @@ Product engineer and architect. I build agents for the busywork and software peo
 
 ## What I’m working on
 
+- 2026-12-09 · [One home for each project's updates](https://odonckers.dev/journal/2026-12-09-odonckers-dev/) (odonckers.dev)
+- 2026-12-08 · [Retiring a project in two pull requests](https://odonckers.dev/journal/2026-12-08-infra/) (Infrastructure)
+- 2026-12-08 · [Calmshell gets its own page](https://odonckers.dev/journal/2026-12-08-odonckers-dev/) (odonckers.dev)
+- 2026-12-07 · [The site says hello first](https://odonckers.dev/journal/2026-12-07-odonckers-dev/) (odonckers.dev)
 - 2026-12-06 · [One gate in front of every release](https://odonckers.dev/journal/2026-12-06-infra/) (Infrastructure)
-- 2026-12-06 · [A calmer site with a terminal underneath](https://odonckers.dev/journal/2026-12-06-odonckers-dev/) (odonckers.dev)
-- 2026-12-06 · [OwenOS checks its own work](https://odonckers.dev/journal/2026-12-06-owenos/) (OwenOS)
-- 2026-12-06 · [Redline 0.2.0 ships, and releases itself from now on](https://odonckers.dev/journal/2026-12-06-redline/) (Redline)
-- 2026-12-05 · [Breaking the API before anyone depends on it](https://odonckers.dev/journal/2026-12-05-domestic-ui/) (domestic-ui)
 
 [Read the journal](https://odonckers.dev/journal/)
 
