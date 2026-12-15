@@ -1,5 +1,7 @@
 <!-- Built from odonckers/dev (src/content) by scripts/profile.mjs. Edit the site's Markdown, not this file. -->
 
+![Computers took too much of our day. I want them to give it back.](https://odonckers.dev/social/x-cover.png)
+
 # Hi, I'm Owen
 
 Product engineer and architect. I build agents for the busywork and software people enjoy, so we log off sooner and talk to each other more.
@@ -40,7 +42,7 @@ Product engineer and architect. I build agents for the busywork and software peo
 
 ## What I work with
 
-[Astro](https://odonckers.dev/stack/astro/) · [Claude Code](https://odonckers.dev/stack/claude-code/) · [Cloudflare](https://odonckers.dev/stack/cloudflare/) · [CSS](https://odonckers.dev/stack/css/) · [Docker](https://odonckers.dev/stack/docker/) · [Expo](https://odonckers.dev/stack/expo/) · [GitHub](https://odonckers.dev/stack/github/) · [GitHub Actions](https://odonckers.dev/stack/github-actions/) · [GPUI](https://odonckers.dev/stack/gpui/) · [Homebrew](https://odonckers.dev/stack/homebrew/) · [HTML](https://odonckers.dev/stack/html/) · [iOS and macOS](https://odonckers.dev/stack/apple-platforms/) · [Markdown](https://odonckers.dev/stack/markdown/) · [MCP](https://odonckers.dev/stack/mcp/) · [Notion](https://odonckers.dev/stack/notion/) · [npm](https://odonckers.dev/stack/npm/) · [Postgres](https://odonckers.dev/stack/postgres/) · [Rust](https://odonckers.dev/stack/rust/) · [Terraform](https://odonckers.dev/stack/terraform/) · [TypeScript](https://odonckers.dev/stack/typescript/) · [UniFFI](https://odonckers.dev/stack/uniffi/) · [Web components](https://odonckers.dev/stack/web-components/) · [WebAssembly](https://odonckers.dev/stack/webassembly/)
+[Android](https://odonckers.dev/stack/android/) · [Angular](https://odonckers.dev/stack/angular/) · [ASP.NET Core Razor](https://odonckers.dev/stack/razor/) · [Astro](https://odonckers.dev/stack/astro/) · [C# and .NET](https://odonckers.dev/stack/dotnet/) · [Claude Code](https://odonckers.dev/stack/claude-code/) · [Cloudflare](https://odonckers.dev/stack/cloudflare/) · [CSS](https://odonckers.dev/stack/css/) · [Datadog](https://odonckers.dev/stack/datadog/) · [Docker](https://odonckers.dev/stack/docker/) · [Duende IdentityServer](https://odonckers.dev/stack/duende-identityserver/) · [Expo](https://odonckers.dev/stack/expo/) · [GitHub](https://odonckers.dev/stack/github/) · [GitHub Actions](https://odonckers.dev/stack/github-actions/) · [GPUI](https://odonckers.dev/stack/gpui/) · [Homebrew](https://odonckers.dev/stack/homebrew/) · [HTML](https://odonckers.dev/stack/html/) · [iOS and macOS](https://odonckers.dev/stack/apple-platforms/) · [Jetpack Compose](https://odonckers.dev/stack/jetpack-compose/) · [Kotlin](https://odonckers.dev/stack/kotlin/) · [Kubernetes](https://odonckers.dev/stack/kubernetes/) · [Markdown](https://odonckers.dev/stack/markdown/) · [MCP](https://odonckers.dev/stack/mcp/) · [Notion](https://odonckers.dev/stack/notion/) · [npm](https://odonckers.dev/stack/npm/) · [OpenID Connect and OAuth 2.0](https://odonckers.dev/stack/openid-connect/) · [OpenTelemetry](https://odonckers.dev/stack/opentelemetry/) · [Postgres](https://odonckers.dev/stack/postgres/) · [Rust](https://odonckers.dev/stack/rust/) · [Terraform](https://odonckers.dev/stack/terraform/) · [TypeScript](https://odonckers.dev/stack/typescript/) · [UniFFI](https://odonckers.dev/stack/uniffi/) · [Web components](https://odonckers.dev/stack/web-components/) · [WebAssembly](https://odonckers.dev/stack/webassembly/)
 
 ## What I hold to
 
@@ -52,4 +54,4 @@ Product engineer and architect. I build agents for the busywork and software peo
 - **The people are the project.** Tools stick when the people using them care. Teach it and go first. Roll out in stages people can keep up with.
 - **Get out of the way.** Fast, keyboard-first, local where it can be. Good tools feel like your own hands. You finish quickly because nothing got in the way.
 
-More, and my writing, at [odonckers.dev](https://odonckers.dev).
+More, and my articles, at [odonckers.dev](https://odonckers.dev).
