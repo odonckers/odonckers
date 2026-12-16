@@ -8,11 +8,11 @@ Product engineer and architect. I build agents for the busywork and software peo
 
 ## What I’m working on
 
-- 2026-12-09 · [One home for each project's updates](https://odonckers.dev/journal/2026-12-09-odonckers-dev/) (odonckers.dev)
-- 2026-12-08 · [Retiring a project in two pull requests](https://odonckers.dev/journal/2026-12-08-infra/) (Infrastructure)
-- 2026-12-08 · [Calmshell gets its own page](https://odonckers.dev/journal/2026-12-08-odonckers-dev/) (odonckers.dev)
-- 2026-12-07 · [The site says hello first](https://odonckers.dev/journal/2026-12-07-odonckers-dev/) (odonckers.dev)
-- 2026-12-06 · [One gate in front of every release](https://odonckers.dev/journal/2026-12-06-infra/) (Infrastructure)
+- 2026-12-14 · [Making a CI check binding](https://odonckers.dev/journal/2026-12-14-infra/) (Infrastructure)
+- 2026-12-14 · [Profile covers from the site's own styles](https://odonckers.dev/journal/2026-12-14-odonckers-dev/) (odonckers.dev)
+- 2026-12-12 · [A shorter home page, and a sidebar that knows where you are](https://odonckers.dev/journal/2026-12-12-odonckers-dev/) (odonckers.dev)
+- 2026-12-11 · [Agents decide, I answer only what only I can](https://odonckers.dev/journal/2026-12-11-owenos/) (OwenOS)
+- 2026-12-10 · [A second coordinator, and rules that agree](https://odonckers.dev/journal/2026-12-10-owenos/) (OwenOS)
 
 [Read the journal](https://odonckers.dev/journal/)
 
@@ -22,6 +22,7 @@ Product engineer and architect. I build agents for the busywork and software peo
 
 - **[OwenOS](https://odonckers.dev/projects/owenos/)** · Running. The operating system I run my own agents on. One shared context every agent reads and writes, so any of them can pick up where another left off.
 - **[Infrastructure](https://odonckers.dev/projects/infra/)** · Running. All of my personal infrastructure as Terraform, so agents can change it through pull requests and I can audit every change.
+- **[Conventions](https://odonckers.dev/projects/conventions/)** · Concept. How I like code written, set down once so every person and agent on my projects works the same way. [Source](https://github.com/odonckers/conventions)
 
 **The site** · Where the work shows. Each evening a routine reads the day's commits and OwenOS tasks, drafts a write-up per project, and opens a pull request here. I read it and merge, and the site and my GitHub profile rebuild on their own.
 
@@ -42,7 +43,7 @@ Product engineer and architect. I build agents for the busywork and software peo
 
 ## What I work with
 
-[Android](https://odonckers.dev/stack/android/) · [Angular](https://odonckers.dev/stack/angular/) · [ASP.NET Core Razor](https://odonckers.dev/stack/razor/) · [Astro](https://odonckers.dev/stack/astro/) · [C# and .NET](https://odonckers.dev/stack/dotnet/) · [Claude Code](https://odonckers.dev/stack/claude-code/) · [Cloudflare](https://odonckers.dev/stack/cloudflare/) · [CSS](https://odonckers.dev/stack/css/) · [Datadog](https://odonckers.dev/stack/datadog/) · [Docker](https://odonckers.dev/stack/docker/) · [Duende IdentityServer](https://odonckers.dev/stack/duende-identityserver/) · [Expo](https://odonckers.dev/stack/expo/) · [GitHub](https://odonckers.dev/stack/github/) · [GitHub Actions](https://odonckers.dev/stack/github-actions/) · [GPUI](https://odonckers.dev/stack/gpui/) · [Homebrew](https://odonckers.dev/stack/homebrew/) · [HTML](https://odonckers.dev/stack/html/) · [iOS and macOS](https://odonckers.dev/stack/apple-platforms/) · [Jetpack Compose](https://odonckers.dev/stack/jetpack-compose/) · [Kotlin](https://odonckers.dev/stack/kotlin/) · [Kubernetes](https://odonckers.dev/stack/kubernetes/) · [Markdown](https://odonckers.dev/stack/markdown/) · [MCP](https://odonckers.dev/stack/mcp/) · [Notion](https://odonckers.dev/stack/notion/) · [npm](https://odonckers.dev/stack/npm/) · [OpenID Connect and OAuth 2.0](https://odonckers.dev/stack/openid-connect/) · [OpenTelemetry](https://odonckers.dev/stack/opentelemetry/) · [Postgres](https://odonckers.dev/stack/postgres/) · [Rust](https://odonckers.dev/stack/rust/) · [Terraform](https://odonckers.dev/stack/terraform/) · [TypeScript](https://odonckers.dev/stack/typescript/) · [UniFFI](https://odonckers.dev/stack/uniffi/) · [Web components](https://odonckers.dev/stack/web-components/) · [WebAssembly](https://odonckers.dev/stack/webassembly/)
+[Android](https://odonckers.dev/stack/android/) · [Angular](https://odonckers.dev/stack/angular/) · [ASP.NET Core Razor](https://odonckers.dev/stack/razor/) · [Astro](https://odonckers.dev/stack/astro/) · [C# and .NET](https://odonckers.dev/stack/dotnet/) · [Claude Code](https://odonckers.dev/stack/claude-code/) · [Cloudflare](https://odonckers.dev/stack/cloudflare/) · [CSS](https://odonckers.dev/stack/css/) · [Datadog](https://odonckers.dev/stack/datadog/) · [Docker](https://odonckers.dev/stack/docker/) · [Duende IdentityServer](https://odonckers.dev/stack/duende-identityserver/) · [Expo](https://odonckers.dev/stack/expo/) · [GitHub](https://odonckers.dev/stack/github/) · [GitHub Actions](https://odonckers.dev/stack/github-actions/) · [GPUI](https://odonckers.dev/stack/gpui/) · [Grok](https://odonckers.dev/stack/grok/) · [Homebrew](https://odonckers.dev/stack/homebrew/) · [HTML](https://odonckers.dev/stack/html/) · [iOS and macOS](https://odonckers.dev/stack/apple-platforms/) · [Jetpack Compose](https://odonckers.dev/stack/jetpack-compose/) · [Kotlin](https://odonckers.dev/stack/kotlin/) · [Kubernetes](https://odonckers.dev/stack/kubernetes/) · [Markdown](https://odonckers.dev/stack/markdown/) · [MCP](https://odonckers.dev/stack/mcp/) · [Notion](https://odonckers.dev/stack/notion/) · [npm](https://odonckers.dev/stack/npm/) · [OpenID Connect and OAuth 2.0](https://odonckers.dev/stack/openid-connect/) · [OpenTelemetry](https://odonckers.dev/stack/opentelemetry/) · [Postgres](https://odonckers.dev/stack/postgres/) · [Rust](https://odonckers.dev/stack/rust/) · [Terraform](https://odonckers.dev/stack/terraform/) · [TypeScript](https://odonckers.dev/stack/typescript/) · [UniFFI](https://odonckers.dev/stack/uniffi/) · [Web components](https://odonckers.dev/stack/web-components/) · [WebAssembly](https://odonckers.dev/stack/webassembly/)
 
 ## What I hold to
 
